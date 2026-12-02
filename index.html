@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Aplikasi pencatatan keuangan pribadi untuk mahasiswa: transaksi, anggaran, target tabungan, utang-piutang, dan laporan.">
+<title>Dompetku – Catatan Keuangan Mahasiswa</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E💰%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Dompetku</h1>
+  <button class="ghost" data-act="toggle-theme" aria-label="Ganti tema terang/gelap">◐</button>
+</header>
+<nav id="nav" aria-label="Menu utama"></nav>
+<main id="view"></main>
+<button class="fab" data-act="add-tx" aria-label="Tambah transaksi">+</button>
+<dialog id="dlg"><form id="form"></form></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
